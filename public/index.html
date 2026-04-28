@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOps Project Application</title>
+    <meta name="description" content="A stunning web application deployed using Docker for the DevOps project.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">DevOps<span>Pro</span></div>
+            <nav>
+                <a href="#" class="active">Home</a>
+                <a href="#">About</a>
+                <a href="#">Features</a>
+                <a href="#">Contact</a>
+            </nav>
+        </header>
+        
+        <main>
+            <div class="hero-content">
+                <div class="badge">🚀 Deployed with Docker</div>
+                <h1>Welcome to<br><span class="gradient-text">Continuous Delivery</span></h1>
+                <p>This beautiful, responsive web application is packaged in a Docker container, ensuring smooth operation across different environments.</p>
+                <div class="cta-buttons">
+                    <button class="btn primary-btn" id="exploreBtn">Explore Features</button>
+                    <button class="btn secondary-btn">View Documentation</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="glass-card">
+                    <div class="card-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                    </div>
+                    <div class="card-body">
+                        <pre><code>
+$ docker build -t my-app .
+$ docker run -p 3000:3000 my-app
+                        </code></pre>
+                        <div class="status">
+                            <span class="status-indicator"></span> Container Running
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        
+        <div class="particles" id="particles"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
